@@ -26,6 +26,8 @@ python publish.py --baseline                                      # classroom-on
 docker compose exec db psql -U de -d bikes -f /raw/check.sql
 ```
 
+After the classroom baseline, reset the disposable lab database with the commands below, then complete the uniqueness test under `ride_date` as described in the assignment. Load the bad batch again and run `python publish.py` without `--baseline` to see publication blocked. Keep the required test in place for the clean run.
+
 When the source sends a clean file:
 
 ```bash
